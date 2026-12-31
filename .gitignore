@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+projects/*/
+!projects/.gitkeep
+glossary/terminology.csv
